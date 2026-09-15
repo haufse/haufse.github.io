@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<main id="main" class="content-shell page-document">
+  <header class="page-header"><h1>{{ page.title }}</h1><p class="page-intro">{{ page.description }}</p></header>
+  
+  {% include teaching-list.html lang=page.lang %}
+  {{ content }}
+</main>

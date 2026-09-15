@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{% assign error_lang = page.lang | default: 'en' %}
+{% assign error_ui = site.data.i18n[error_lang] %}
+<main id="main" class="content-shell page-document error-page">
+  <p class="eyebrow">404</p><h1>{{ error_ui.not_found }}</h1><p class="page-intro">{{ error_ui.not_found_message }}</p>
+  <a class="button" href="{% include page-url.html key='about' lang=error_lang %}">{{ error_ui.back_home }}</a>
+</main>

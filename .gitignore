@@ -5,8 +5,10 @@ _site/
 # Ignore the directory for local files during development
 local/
 
-# Ignore the Gemfile that is generated
-Gemfile.lock
+# Local Bundler configuration and installed dependencies
+.bundle/
+vendor/
+.jekyll-cache/
 
 # Ingore files created by npm
 node_modules

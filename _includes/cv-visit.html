@@ -1,0 +1,22 @@
+{% assign visit = include.visit %}
+{% assign visit_lang = include.lang | default: page.lang | default: 'en' %}
+{% assign visit_entry = visit.cv_entry %}
+{% assign visit_institution = site.data.cv.institutions[visit_entry.institution] %}
+<div class="timeline-entry">
+  <div class="timeline-date">{{ visit.year | escape }}</div>
+  <div class="timeline-content">
+    <h3><a href="{{ visit.url | relative_url }}">{{ visit_entry.title[visit_lang] | escape }}</a></h3>
+    <p class="timeline-institution">{{ visit_institution.name | escape }}{% if visit_institution.country %}, {{ site.data.cv.countries[visit_institution.country][visit_lang] | escape }}{% endif %}</p>
+    <ul>
+    {% for detail in visit_entry.details %}
+      {% assign detail_text = detail[visit_lang] %}
+      {% for fact in visit_entry.facts %}
+        {% assign placeholder = fact[0] | prepend: '%' | append: '%' %}
+        {% assign value = fact[1] | append: '' %}
+        {% assign detail_text = detail_text | replace: placeholder, value %}
+      {% endfor %}
+      <li>{{ detail_text | markdownify }}</li>
+    {% endfor %}
+    </ul>
+  </div>
+</div>

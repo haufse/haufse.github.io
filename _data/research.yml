@@ -1,0 +1,36 @@
+---
+- id: extremes
+  title:
+    en: Statistics of extremes
+    de: Extremwertstatistik
+    fr: Statistique des extrêmes
+  text:
+    en: Statistical methods for rare events, extreme order statistics, and time series.
+    de: Statistische Methoden für seltene Ereignisse, extreme Ordnungsstatistiken
+      und Zeitreihen.
+    fr: Méthodes statistiques pour les événements rares, les statistiques d’ordre
+      extrêmes et les séries temporelles.
+- id: climate
+  title:
+    en: Weather & climate
+    de: Wetter & Klima
+    fr: Météo et climat
+  text:
+    en: Extreme weather events, climate change, and probabilistic event attribution
+      within ClimXtreme.
+    de: Extreme Wetterereignisse, Klimawandel und probabilistische Ereignisattribution
+      im ClimXtreme-Projekt.
+    fr: Événements météorologiques extrêmes, changement climatique et attribution
+      probabiliste au sein de ClimXtreme.
+- id: neuroscience
+  title:
+    en: Computational neuroscience
+    de: Rechnergestützte Neurowissenschaften
+    fr: Neurosciences computationnelles
+  text:
+    en: Earlier work applying statistical learning and regression methods to neuroscience
+      data.
+    de: Frühere Arbeiten zur Anwendung statistischen Lernens und von Regressionsmethoden
+      auf neurowissenschaftliche Daten.
+    fr: Travaux antérieurs appliquant l’apprentissage statistique et la régression
+      aux données neuroscientifiques.

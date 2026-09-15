@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<main id="main" class="content-shell page-document">
+  <header class="page-header"><h1>{{ page.title }}</h1><p class="page-intro">{{ page.description }}</p></header>
+  {% capture map_url %}{% include page-url.html key='talkmap' lang=page.lang %}{% endcapture %}
+    <p><a class="button button-secondary" href="{{ map_url | strip }}">{{ site.data.research-ui[page.lang].map_link }}</a></p>
+  {% include talk-list.html lang=page.lang %}
+  {{ content }}
+</main>

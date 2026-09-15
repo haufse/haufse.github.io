@@ -1,0 +1,16 @@
+{% assign publications_lang = include.lang | default: page.lang | default: 'en' %}
+{% assign sorted_publications = site.publications | sort: 'sort_order' | reverse %}
+{% if include.compact %}{% assign category_heading = 3 %}{% assign entry_heading = 4 %}{% else %}{% assign category_heading = 2 %}{% assign entry_heading = 3 %}{% endif %}
+<div class="publication-list">
+{% for publication_category in site.data.publication_categories %}
+  {% assign category_items = sorted_publications | where: 'category', publication_category.id %}
+  {% if category_items.size > 0 %}
+  <section class="publication-category">
+    <h{{ category_heading }} class="section-heading">{{ publication_category.title[publications_lang] }}</h{{ category_heading }}>
+    {% for publication_item in category_items %}
+      {% include publication-entry.html item=publication_item lang=publications_lang compact=include.compact heading_level=entry_heading %}
+    {% endfor %}
+  </section>
+  {% endif %}
+{% endfor %}
+</div>

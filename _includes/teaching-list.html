@@ -1,0 +1,16 @@
+{% assign teaching_lang = include.lang | default: page.lang | default: 'en' %}
+{% assign teaching_ui = site.data.research-ui[teaching_lang] %}
+{% assign sorted_teaching = site.teaching | sort: 'sort_order' | reverse %}
+{% if include.compact %}{% assign teaching_heading = 3 %}{% else %}{% assign teaching_heading = 2 %}{% endif %}
+<div class="timeline">
+{% for teaching_item in sorted_teaching %}
+  <article class="timeline-entry">
+    <div class="timeline-date">{{ teaching_item.period | escape }}</div>
+    <div class="timeline-content">
+      <h{{ teaching_heading }}>{{ teaching_item.titles[teaching_lang] | default: teaching_item.title | escape }}</h{{ teaching_heading }}>
+      {% if teaching_item.venue %}<p class="publication-meta">{{ teaching_item.venue | escape }}</p>{% endif %}
+      {{ teaching_item.descriptions[teaching_lang] | markdownify }}
+    </div>
+  </article>
+{% endfor %}
+</div>

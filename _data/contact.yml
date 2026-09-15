@@ -1,0 +1,25 @@
+---
+email: erik.haufs@rub.de
+phone: "+49 234 / 32-19597"
+phone_uri: "+492343219597"
+office: IB 2/173
+street: Universitätsstraße 150
+postal_code: '44801'
+city: Bochum
+institution:
+  en: Ruhr University Bochum
+  de: Ruhr-Universität Bochum
+  fr: Université de la Ruhr à Bochum
+faculty:
+  en: Faculty of Mathematics
+  de: Fakultät für Mathematik
+  fr: Faculté de Mathématiques
+chair:
+  en: Chair of Mathematical Statistics
+  de: Lehrstuhl für Mathematische Statistik
+  fr: Chaire de Statistique Mathématique
+chair_url: https://math.ruhr-uni-bochum.de/en/faculty/professorships/stochastics/group-buecher/
+advisor: Prof. Dr. Axel Bücher
+advisor_url: https://math.ruhr-uni-bochum.de/en/faculty/professorships/stochastics/group-buecher/staff/axel-buecher/
+project: ClimXtreme
+project_url: https://www.climxtreme.de/

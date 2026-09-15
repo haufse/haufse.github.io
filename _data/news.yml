@@ -1,0 +1,74 @@
+---
+- id: bernoulli-accepted
+  period: '2026'
+  text:
+    en: Our paper on blockwise top-two order statistics has been accepted for publication
+      in Bernoulli.
+    de: Unser Artikel über die beiden größten Ordnungsstatistiken pro Block wurde
+      zur Veröffentlichung in Bernoulli angenommen.
+    fr: Notre article sur les deux plus grandes statistiques d’ordre par bloc a été
+      accepté pour publication dans Bernoulli.
+  url: https://arxiv.org/abs/2502.15036
+- id: leuven-visit
+  period: '2026'
+  text:
+    en: A two-month research visit with Prof. Dr. Johan Segers at KU Leuven, Belgium.
+    de: Zweimonatiger Forschungsaufenthalt bei Prof. Dr. Johan Segers an der KU Leuven
+      in Belgien.
+    fr: Séjour de recherche de deux mois auprès du Prof. Dr. Johan Segers à la KU
+      Leuven, en Belgique.
+- id: canada-visits
+  period: 2025-08
+  text:
+    en: In July and August, I spent two months visiting the University of Toronto
+      and Université du Québec à Montréal.
+    de: Im Juli und August war ich für insgesamt zwei Monate zu Forschungsaufenthalten
+      an der University of Toronto und der Université du Québec à Montréal.
+    fr: En juillet et août, j’ai effectué deux mois de séjours de recherche à l’Université
+      de Toronto et à l’Université du Québec à Montréal.
+- id: eva-data-challenge
+  period: 2025-06
+  text:
+    en: I presented our Data Challenge results, jointly with Alexis Boulin, in an
+      invited talk at EVA 2025.
+    de: In einem eingeladenen Vortrag auf der EVA 2025 präsentierte ich unsere gemeinsam
+      mit Alexis Boulin erarbeiteten Data-Challenge-Ergebnisse.
+    fr: J’ai présenté nos résultats du Data Challenge, obtenus avec Alexis Boulin,
+      lors d’une conférence invitée à EVA 2025.
+- id: eva-talk
+  period: 2025-06
+  text:
+    en: I gave a contributed talk at the Extreme Value Analysis conference in Chapel
+      Hill, USA.
+    de: Ich hielt einen Vortrag auf der Extreme-Value-Analysis-Konferenz in Chapel
+      Hill, USA.
+    fr: J’ai donné une présentation à la conférence Extreme Value Analysis à Chapel
+      Hill, aux États-Unis.
+- id: realization-grant
+  period: 2025-05
+  text:
+    en: I received an International Realization Grant from the RUB Research School.
+    de: Ich erhielt einen International Realization Grant der RUB Research School.
+    fr: J’ai reçu une bourse International Realization Grant de la RUB Research School.
+- id: first-preprint
+  period: 2025-02
+  text:
+    en: We submitted my first preprint on blockwise top-two order statistics.
+    de: Wir reichten meinen ersten Preprint über die beiden größten Ordnungsstatistiken
+      pro Block ein.
+    fr: Nous avons soumis mon premier préprint sur les deux plus grandes statistiques
+      d’ordre par bloc.
+  url: https://arxiv.org/abs/2502.15036
+- id: doctoral-scholarship
+  period: 2025-01
+  text:
+    en: I was awarded a doctoral scholarship by the Studienstiftung des Deutschen
+      Volkes.
+    de: Ich erhielt ein Promotionsstipendium der Studienstiftung des Deutschen Volkes.
+    fr: J’ai obtenu une bourse de doctorat de la Studienstiftung des Deutschen Volkes.
+- id: bernoulli-poster
+  period: 2024-08
+  text:
+    en: I presented a poster at the Bernoulli–IMS World Congress in Bochum.
+    de: Ich präsentierte ein Poster auf dem Bernoulli–IMS World Congress in Bochum.
+    fr: J’ai présenté un poster au Congrès mondial Bernoulli–IMS à Bochum.

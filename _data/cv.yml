@@ -1,0 +1,430 @@
+# Shared CV facts; research visits reference their authoritative _talks record.
+---
+ui:
+  navigation:
+    en: CV sections
+    de: Abschnitte des Lebenslaufs
+    fr: Rubriques du CV
+  print:
+    en: Print / save as PDF
+    de: Drucken / als PDF speichern
+    fr: Imprimer / enregistrer en PDF
+  print_hint:
+    en: Use your browser’s print dialog to save a PDF copy.
+    de: Über den Druckdialog des Browsers lässt sich eine PDF-Version speichern.
+    fr: Le dialogue d’impression du navigateur permet d’enregistrer une copie PDF.
+  expected:
+    en: expected
+    de: voraussichtlich
+    fr: prévu
+institutions:
+  rub:
+    name: Ruhr-Universität Bochum
+  hhu:
+    name: Heinrich-Heine-Universität Düsseldorf
+  school:
+    name: Marie-Curie-Gymnasium Neuss
+  leuven:
+    name: KU Leuven
+    country: belgium
+  uqam:
+    name: Université du Québec à Montréal (UQAM)
+    country: canada
+  toronto:
+    name: University of Toronto
+    country: canada
+  juelich:
+    name: Forschungszentrum Jülich
+  studienstiftung:
+    name: Studienstiftung des Deutschen Volkes
+  eth:
+    name: ETH Zürich
+  rub_research_school:
+    name: RUB Research School
+  reviewed_journals:
+    name: Extremes; Journal of Multivariate Analysis; Statistics and Computing
+  novesia:
+    name: DJK Novesia Neuss
+countries:
+  belgium:
+    en: Belgium
+    de: Belgien
+    fr: Belgique
+  canada:
+    en: Canada
+    de: Kanada
+    fr: Canada
+sections:
+- id: education
+  title:
+    en: Education
+    de: Ausbildung
+    fr: Formation
+  entries:
+  - period: 2024–2027
+    expected: true
+    title:
+      en: Fast-track PhD in Mathematical Statistics
+      de: Fast-Track-Promotion in Mathematischer Statistik
+      fr: Doctorat en statistique mathématique, parcours accéléré
+    institution: rub
+    facts:
+      supervisor: Prof. Dr. Axel Bücher
+      co_supervisor: Prof. Dr. Holger Dette
+      degree: M.Sc.
+      grade: '1.1'
+    details:
+    - en: 'Supervision: %supervisor%; co-supervision: %co_supervisor%.'
+      de: 'Betreuung: %supervisor%; Co-Betreuung: %co_supervisor%.'
+      fr: 'Direction : %supervisor% ; codirection : %co_supervisor%.'
+    - en: 'Includes a **%degree% in Mathematics**, grade: **%grade%**.'
+      de: 'Inklusive **%degree% Mathematik**, Note: **%grade%**.'
+      fr: 'Comprend un **%degree% en mathématiques**, note : **%grade%**.'
+    - en: 'Focus: extreme value theory, environmental extremes, attribution.'
+      de: 'Schwerpunkte: Extremwerttheorie, Umweltextreme, Attribution.'
+      fr: 'Domaines de recherche : théorie des valeurs extrêmes, extrêmes environnementaux,
+        attribution.'
+  - period: 2021–2024
+    title:
+      en: Mathematics
+      de: Mathematik
+      fr: Mathématiques
+    institution: hhu
+    facts:
+      preparation_period: 10.2023–03.2024
+      bachelor_period: 10.2021–08.2023
+      degree: B.Sc.
+      semesters: 4
+      regular_semesters: 6
+      grade: '1.3'
+      best_grade: '1.0'
+    details:
+    - en: "%preparation_period%: preparation for PhD studies in Mathematics as well
+        as Artificial Intelligence & Data Science."
+      de: "%preparation_period%: Vorbereitung auf die Promotion in Mathematik sowie
+        Künstlicher Intelligenz & Data Science."
+      fr: "%preparation_period% : préparation au doctorat en mathématiques ainsi qu’en
+        intelligence artificielle et science des données."
+    - en: "%bachelor_period%: **%degree% in Mathematics**, completed in %semesters%
+        instead of the regular %regular_semesters% semesters, grade: **%grade%** (best:
+        %best_grade%)."
+      de: "%bachelor_period%: **%degree% Mathematik**, abgeschlossen in %semesters%
+        statt regulär %regular_semesters% Semestern, Note: **%grade%** (beste: %best_grade%)."
+      fr: "%bachelor_period% : **%degree% en mathématiques**, obtenu en %semesters%
+        semestres au lieu de %regular_semesters%, note : **%grade%** (meilleure :
+        %best_grade%)."
+  - period: 2013–2021
+    title:
+      en: Abitur with a special academic achievement
+      de: Abitur mit besonderer Lernleistung
+      fr: Abitur avec un travail académique supplémentaire
+    institution: school
+    facts:
+      grade: '1.0'
+      points: 871
+      maximum_points: 900
+    details:
+    - en: Distinctions in mathematics, chemistry, and natural sciences.
+      de: Auszeichnungen in Mathematik, Chemie und Naturwissenschaften.
+      fr: Distinctions en mathématiques, chimie et sciences naturelles.
+    - en: 'Grade: **%grade% [%points%/%maximum_points%]** (best: %grade% [%maximum_points%/%maximum_points%]).'
+      de: 'Note: **%grade% [%points%/%maximum_points%]** (beste: %grade% [%maximum_points%/%maximum_points%]).'
+      fr: 'Note : **%grade% [%points%/%maximum_points%]** (meilleure : %grade% [%maximum_points%/%maximum_points%]).'
+- id: employment
+  title:
+    en: Employment & research visits
+    de: Berufserfahrung & Forschungsaufenthalte
+    fr: Expérience professionnelle et séjours de recherche
+  entries:
+  - period: 2024–2027
+    title:
+      en: Research associate
+      de: Wissenschaftlicher Mitarbeiter
+      fr: Chercheur scientifique
+    institution: rub
+    facts:
+      project: ClimXtreme
+      funder: BMFTR
+    details:
+    - en: "%project% project, funded by the %funder%."
+      de: "%project%-Projekt, gefördert durch das %funder%."
+      fr: Projet %project%, financé par le %funder%.
+  - visit: leuven-2026
+  - visit: 2025-08-01-visit
+  - visit: 2025-07-01-visit
+  - period: 2022–2023
+    title:
+      en: Teaching assistant
+      de: Lehrassistenz
+      fr: Assistant d’enseignement
+    institution: hhu
+  - period: 2021–2023
+    title:
+      en: Working student & bachelor’s thesis
+      de: Werkstudent & Bachelorarbeit
+      fr: Assistant étudiant et mémoire de licence
+    institution: juelich
+    facts:
+      assistant_period: 2021–2022
+      assistant_institutes: Institute of Computational and Systems Neuroscience (INM-6)
+        & Theoretical Neuroscience (IAS-6)
+      thesis_institute: Institute for Structural and Functional Organisation of the
+        Brain (INM-1)
+    details:
+    - en: "%assistant_period%: student assistant at the %assistant_institutes%."
+      de: "%assistant_period%: studentische Hilfskraft am %assistant_institutes%."
+      fr: "%assistant_period% : assistant étudiant au %assistant_institutes%."
+    - en: Machine learning, including hidden Markov models, applied to in vivo macaque
+        spike data.
+      de: Maschinelles Lernen, einschließlich Hidden-Markov-Modellen, angewandt auf
+        in vivo erhobene neuronale Aktivitätsdaten von Makaken.
+      fr: Apprentissage automatique, notamment les modèles de Markov cachés, appliqué
+        à des données d’activité neuronale enregistrées in vivo chez le macaque.
+    - en: Bachelor’s thesis at the %thesis_institute%.
+      de: Bachelorarbeit am %thesis_institute%.
+      fr: Mémoire de licence au %thesis_institute%.
+- id: honors
+  title:
+    en: Honors & grants
+    de: Auszeichnungen & Stipendien
+    fr: Distinctions et bourses
+  entries:
+  - period: 2024–2027
+    title:
+      en: PhD funding — employment & travel support
+      de: Promotionsförderung — Beschäftigung & Reiseförderung
+      fr: Financement doctoral — emploi et soutien aux déplacements
+    institution: studienstiftung
+    details:
+    - en: Full stipend.
+      de: Vollstipendium.
+      fr: Bourse complète.
+  - period: '2026'
+    title:
+      en: Travel grant
+      de: Reisestipendium
+      fr: Bourse de mobilité
+    institution: eth
+    facts:
+      conference: Advances in Risk Modeling
+    details:
+    - en: For the conference *%conference%*.
+      de: Für die Konferenz *%conference%*.
+      fr: Pour la conférence *%conference%*.
+  - period: '2025'
+    title:
+      en: Travel grant
+      de: Reisestipendium
+      fr: Bourse de mobilité
+    institution: rub_research_school
+    facts:
+      program: International Realization Budget
+    details:
+    - en: "%program%."
+      de: "%program%."
+      fr: "%program%."
+  - period: '2024'
+    title:
+      en: Student scholarship
+      de: Studierendenstipendium
+      fr: Bourse d’études
+    institution: studienstiftung
+  - period: 2021–2023
+    title:
+      en: Student scholarship
+      de: Studierendenstipendium
+      fr: Bourse d’études
+    institution: hhu
+    facts:
+      program: Deutschlandstipendium
+    details:
+    - en: "%program%."
+      de: "%program%."
+      fr: "%program%."
+  - period: '2021'
+    title:
+      en: Abitur awards
+      de: Auszeichnungen zum Abitur
+      fr: Prix de l’Abitur
+    facts:
+      mathematics_society: Deutsche Mathematiker-Vereinigung (DMV)
+      chemistry_society: Gesellschaft Deutscher Chemiker (GDCh)
+      medal: Theodor-Schwann
+      city: Neuss
+    details:
+    - en: "%mathematics_society%."
+      de: "%mathematics_society%."
+      fr: "%mathematics_society%."
+    - en: "%chemistry_society%."
+      de: "%chemistry_society%."
+      fr: "%chemistry_society%."
+    - en: "%medal% Medal of the City of %city% for the best STEM performance."
+      de: "%medal%-Medaille der Stadt %city% für die beste MINT-Leistung."
+      fr: Médaille %medal% de la ville de %city% pour les meilleurs résultats en sciences,
+        technologie, ingénierie et mathématiques.
+    - en: Numerous successful participations in student competitions, particularly
+        Mathematical Olympiads.
+      de: Zahlreiche Erfolge bei Schülerwettbewerben, insbesondere Mathematik-Olympiaden.
+      fr: Nombreuses participations réussies à des concours scolaires, notamment aux
+        Olympiades de mathématiques.
+- id: teaching
+  title:
+    en: Teaching
+    de: Lehre
+    fr: Enseignement
+  collection: teaching
+- id: publications
+  title:
+    en: Publications
+    de: Veröffentlichungen
+    fr: Publications
+  collection: publications
+- id: talks
+  title:
+    en: Talks & conference contributions
+    de: Vorträge & Konferenzbeiträge
+    fr: Présentations et contributions aux conférences
+  collection: talks
+- id: service
+  title:
+    en: Academic service
+    de: Akademische Tätigkeiten
+    fr: Activités au service de la communauté scientifique
+  entries:
+  - period: 2025–
+    title:
+      en: Journal reviewer
+      de: Gutachter
+      fr: Évaluateur d’articles
+    institution: reviewed_journals
+  - period: '2026'
+    title:
+      en: Peer reviewer
+      de: Gutachter
+      fr: Évaluateur
+    institution: rub_research_school
+    details:
+    - en: Evaluation of doctoral funding proposals.
+      de: Begutachtung von Anträgen auf Promotionsförderung.
+      fr: Évaluation des demandes de financement doctoral.
+  - period: '2026'
+    title:
+      en: Stand-in commission member
+      de: Stellvertretendes Kommissionsmitglied
+      fr: Membre suppléant de la commission
+    institution: studienstiftung
+    details:
+    - en: Participation in scholarship evaluation.
+      de: Mitwirkung bei der Stipendienauswahl.
+      fr: Participation à la sélection des boursiers.
+- id: voluntary
+  title:
+    en: Voluntary work
+    de: Ehrenamtliche Tätigkeiten
+    fr: Engagement bénévole
+  entries:
+  - period: 2016–2025
+    title:
+      en: Mathematical academies
+      de: Mathematische Akademien
+      fr: Académies de mathématiques
+    details:
+    - en: Associated with the Mathematical Olympiads; attendance during school.
+      de: Im Umfeld der Mathematik-Olympiaden; Teilnahme während der Schulzeit.
+      fr: En lien avec les Olympiades de mathématiques ; participation pendant la
+        scolarité.
+    - en: Lecturer at regional mathematical weekends since completing the Abitur.
+      de: Seit dem Abitur Dozent bei regionalen mathematischen Wochenenden.
+      fr: Intervenant lors de week-ends régionaux de mathématiques depuis l’Abitur.
+  - period: 2016–2025
+    title:
+      en: Mathematical Olympiads
+      de: Mathematik-Olympiaden
+      fr: Olympiades de mathématiques
+    facts:
+      coordination_year: '2025'
+      city: Bochum
+      coordination_round: 2
+      rounds: 3
+      grader_since: '2023'
+    details:
+    - en: Coordinator of grading for round %coordination_round% in %city% in %coordination_year%.
+      de: Koordination der Korrektur der %coordination_round%. Runde %coordination_year%
+        in %city%.
+      fr: Coordination de la correction du tour %coordination_round% à %city% en %coordination_year%.
+    - en: Several successful participations in the first %rounds% rounds.
+      de: Mehrfache erfolgreiche Teilnahme an den ersten %rounds% Runden.
+      fr: Plusieurs participations réussies aux %rounds% premiers tours.
+    - en: Proofreader and grader in the first %rounds% rounds since %grader_since%.
+      de: Seit %grader_since% Korrektor und Gutachter in den ersten %rounds% Runden.
+      fr: Correcteur et évaluateur des %rounds% premiers tours depuis %grader_since%.
+  - period: 2025–2026
+    title:
+      en: Youth table tennis coach & youth department chair
+      de: Jugendtrainer & Jugendleiter Tischtennis
+      fr: Entraîneur de jeunes et responsable de la section jeunesse de tennis de
+        table
+    institution: novesia
+- id: skills
+  title:
+    en: Skills & interests
+    de: Fähigkeiten & Interessen
+    fr: Compétences et centres d’intérêt
+  entries:
+  - title:
+      en: Programming
+      de: Programmierung
+      fr: Programmation
+    facts:
+      tools: Python, R, Mathematica
+    details:
+    - en: Especially %tools%.
+      de: Insbesondere %tools%.
+      fr: Principalement %tools%.
+  - title:
+      en: Scientific writing
+      de: Wissenschaftliches Schreiben
+      fr: Rédaction scientifique
+    facts:
+      tool: LaTeX
+    details:
+    - en: "%tool%."
+      de: "%tool%."
+      fr: "%tool%."
+  - title:
+      en: Languages
+      de: Sprachen
+      fr: Langues
+    facts:
+      german_level: C2
+      english_level: C1
+      english_certificate: Cambridge Advanced English
+    details:
+    - en: German (%german_level%).
+      de: Deutsch (%german_level%).
+      fr: Allemand (%german_level%).
+    - en: English (%english_level%, %english_certificate%).
+      de: Englisch (%english_level%, %english_certificate%).
+      fr: Anglais (%english_level%, %english_certificate%).
+    - en: French (beginner).
+      de: Französisch (Anfänger).
+      fr: Français (débutant).
+  - title:
+      en: Sports
+      de: Sport
+      fr: Sport
+    details:
+    - en: 'Table tennis: active player and voluntary assistant youth coach.'
+      de: 'Tischtennis: aktiver Spieler und ehrenamtlicher Co-Trainer im Jugendbereich.'
+      fr: 'Tennis de table : joueur actif et entraîneur adjoint bénévole de jeunes.'
+    - en: Road cycling and mountain biking.
+      de: Rennrad und Mountainbike.
+      fr: Cyclisme sur route et VTT.
+  - title:
+      en: Music
+      de: Musik
+      fr: Musique
+    details:
+    - en: Trumpet player in several school bands.
+      de: Trompeter in mehreren Schulbands.
+      fr: Trompettiste dans plusieurs groupes scolaires.

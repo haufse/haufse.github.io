@@ -1,0 +1,20 @@
+- id: articles
+  title:
+    en: Peer-reviewed articles
+    de: Begutachtete Artikel
+    fr: Articles évalués par les pairs
+- id: preprints
+  title:
+    en: Preprints
+    de: Preprints
+    fr: Prépublications
+- id: working
+  title:
+    en: Working papers
+    de: Laufende Arbeiten
+    fr: Travaux en cours
+- id: theses
+  title:
+    en: Theses
+    de: Abschlussarbeiten
+    fr: Mémoires

@@ -1,127 +1,23 @@
-{% include base_path %}
-
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg">
-            <a href="{{ base_path }}/">{{ site.title }}</a>
-          </li>
-
-          {% assign lang_prefix = '' %}
-          {% if page.lang == 'de' %}
-            {% assign lang_prefix = '/de' %}
-          {% elsif page.lang == 'fr' %}
-            {% assign lang_prefix = '/fr' %}
-          {% endif %}
-
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign full_url = link.url %}
-            {% else %}
-              {% assign full_url = lang_prefix | append: link.url %}
-            {% endif %}
-
-            <li class="masthead__menu-item">
-              <a href="{{ full_url }}">{{ link.title }}</a>
-            </li>
-          {% endfor %}
-
-          <li class="masthead__menu-item dropdown language-switcher">
-            <a href="#" class="dropdown-toggle">Language ▾</a>
-            <ul class="dropdown-menu">
-              <li><a href="/">English</a></li>
-              <li><a href="/de/">Deutsch</a></li>
-              <li><a href="/fr/">Français</a></li>
-            </ul>
-          </li>
-
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+{% assign nav_lang = page.lang | default: 'en' %}
+{% assign nav_ui = site.data.i18n[nav_lang] %}
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-brand" href="{% include page-url.html key='about' lang=nav_lang %}" aria-label="{{ site.name }} — {{ nav_ui.nav.about }}"><span class="brand-mark" aria-hidden="true">eh<span>.</span></span><span>{{ site.name }}</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>{{ nav_ui.menu }} <span aria-hidden="true">☰</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="{{ nav_ui.navigation }}">
+      <ul>
+      {% for link in site.data.navigation.main %}
+        {% assign active_key = page.translation_key | default: page.collection %}
+        {% if active_key == 'talkmap' %}{% assign active_key = 'talks' %}{% endif %}
+        <li><a href="{% include page-url.html key=link.key lang=nav_lang %}"{% if active_key == link.key %} aria-current="page"{% endif %}>{{ nav_ui.nav[link.key] }}</a></li>
+      {% endfor %}
+      </ul>
+    </nav>
+    <nav class="language-nav" aria-label="{{ nav_ui.language }}">
+      {% for language in site.data.languages %}
+        {% assign language_key = page.translation_key | default: page.collection | default: 'about' %}
+        <a href="{% include page-url.html key=language_key lang=language.code %}" lang="{{ language.code }}" hreflang="{{ language.code }}" aria-label="{{ language.name }}"{% if nav_lang == language.code %} aria-current="true"{% endif %}>{{ language.code | upcase }}</a>
+      {% endfor %}
+    </nav>
   </div>
-</div>
-
-
-<!-- {% include base_path %}
-
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            {% assign lang_prefix = '' %}
-            {% if page.lang == 'de' %}
-              {% assign lang_prefix = '/de' %}
-            {% elsif page.lang == 'fr' %}
-              {% assign lang_prefix = '/fr' %}
-            {% endif %}
-
-            <li class="masthead__menu-item">
-              <a href="{{ lang_prefix }}{{ domain }}{{ link.url }}">{{ link.title }}</a>
-            </li>
-          {% endfor %}
-
-          <li class="masthead__menu-item dropdown language-switcher">
-            <a href="#" class="dropdown-toggle">Language ▾</a>
-            <ul class="dropdown-menu">
-              <li><a href="/">English</a></li>
-              <li><a href="/de/">Deutsch</a></li>
-              <li><a href="/fr/">Français</a></li>
-            </ul>
-          </li>
-
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
-  </div>
-</div> -->
-
-
-<!-- {% include base_path %}
-
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-
-          <li class="masthead__menu-item dropdown language-switcher">
-            <a href="#" class="dropdown-toggle">Language ▾</a>
-            <ul class="dropdown-menu">
-              <li><a href="/">English</a></li>
-              <li><a href="/de/">Deutsch</a></li>
-              <li><a href="/fr/">Français</a></li>
-            </ul>
-          </li>
-
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
-  </div>
-</div> -->
-
-
+</header>

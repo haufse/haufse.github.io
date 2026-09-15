@@ -1,0 +1,5 @@
+{%- assign route_language = include.lang | default: page.lang | default: 'en' -%}
+{%- assign route_pages = site.pages | where: 'translation_key', include.key -%}
+{%- assign route_target = route_pages | where: 'lang', route_language | first -%}
+{%- unless route_target -%}{%- assign route_target = route_pages | where: 'lang', 'en' | first -%}{%- endunless -%}
+{%- if route_target -%}{{- route_target.url | relative_url -}}{%- else -%}{{- '/' | relative_url -}}{%- endif -%}

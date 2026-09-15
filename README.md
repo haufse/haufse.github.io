@@ -1,75 +1,180 @@
-# Academic Pages
-**Academic Pages is a Github Pages template for academic websites.**
+# Erik Haufs — personal website
 
-# Getting Started
+This is the source for [www.haufs.de](https://www.haufs.de), an academic website built with Jekyll and based on Academic Pages / Minimal Mistakes. The site has English, German, and French versions.
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and add your content.
-1. Upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+Most updates belong in **one shared data file or collection record**. The three language pages reuse those records. Dates, links, names, paper statuses, and formatting no longer need separate edits in each language.
 
-See more info at https://academicpages.github.io/
+## Where to make a change
 
-## Running locally
+| Change | Edit |
+| --- | --- |
+| News | `_data/news.yml` |
+| CV education, employment, awards, service, or skills | `_data/cv.yml` |
+| Email, office, postal address, and affiliation | `_data/contact.yml` |
+| Homepage introduction | `_pages/about.md`, `_pages/de/about.md`, `_pages/fr/about.md` |
+| Research interests | `_data/research.yml` |
+| Publications, including their status | One file in `_publications/` |
+| Talks, conference contributions, and research visits | One file in `_talks/` |
+| Teaching | One file in `_teaching/` |
+| Navigation order | `_data/navigation.yml` |
+| Shared labels and homepage wording | `_data/i18n.yml` |
+| Research labels, talk types, and map wording | `_data/research-ui.yml` |
+| Publication category headings | `_data/publication_categories.yml` |
+| Language names and locales | `_data/languages.yml` |
+| Site name, domain, and social profiles | `_config.yml` |
+| Photos and downloadable documents | `images/` and `files/` |
+| Colors, typography, layout, and print styles | `_sass/_site.scss` |
+| Mobile navigation and print-button behavior | `assets/js/site.js` |
 
-When you are initially working your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
+Keep YAML indentation consistent: use spaces, never tabs. Quote values containing a colon and quote years or dates intended as display text. Text fields with `en`, `de`, and `fr` need all three translations; proper names, dates, and links normally sit outside those fields.
 
-1. Clone the repository and made updates as detailed above.
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distribution and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+Do not edit `_site/`: Jekyll recreates it at each build. The templates in `_layouts/` and `_includes/` control shared presentation.
 
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
+## Add news
 
-## Using Docker
+Add an entry to `_data/news.yml`, with a unique short `id`, a shared `period` (`YYYY` or `YYYY-MM`), and translated text. For example:
 
-Working from a different OS, or just want to avoid installing dependencies? You can use the provided `Dockerfile` to build a container that will run the site for you if you have [Docker](https://www.docker.com/) installed.
-
-Start by build the container:
-
-```bash
-docker build -t jekyll-site .
+```yaml
+- id: new-research-update
+  period: "2026-09"
+  text:
+    en: "Describe the research update here."
+    de: "Die Neuigkeit hier beschreiben."
+    fr: "Décrire ici cette actualité de recherche."
+  url: /publications/
 ```
 
-Next, run the container:
-```bash
-docker run -p 4000:4000 --rm -v $(pwd):/usr/src/app jekyll-site
+The link is optional. Keep entries in newest-first order. The homepage shows recent news and gives access to older entries. Write the three versions together so readers see the same update in every language.
+
+## Update the CV
+
+`_data/cv.yml` contains the CV sections and their entries. A typical entry looks like this:
+
+```yaml
+- period: "2024–2027"
+  title:
+    en: Research associate
+    de: Wissenschaftlicher Mitarbeiter
+    fr: Chercheur scientifique
+  institution: rub
+  facts:
+    project: ClimXtreme
+  details:
+    - en: "Research in the %project% project."
+      de: "Forschung im Projekt %project%."
+      fr: "Recherche dans le projet %project%."
 ```
 
-# Maintenance
+Place an entry inside the appropriate section's `entries` list. `institution` refers to an entry under `institutions` in the same file. Shared values in `facts` are substituted into translated `details` using `%fact_name%`; changing a fact once updates all three versions. Dates belong in `period`. Use `expected: true` when the end date is anticipated. Entries in the skills section may omit a period.
 
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
+Research visits in the employment section use `visit: RECORD_ID` to reference the `record_id` of a `_talks` file. Edit that record’s `year`, `cv_entry` (translated titles/details and shared host/duration facts), venue, and location once for the CV, talk page, and map.
 
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii) and additional maintainers would be welcomed.
+The publications, talks, and teaching sections read their collections automatically. Update those collection files instead of duplicating their information in the CV. Keep section `id` values stable because the CV navigation links to them.
 
-## Bugfixes and enhancements
+To make a PDF, open the CV in the desired language and select **Print / save as PDF** (or use your browser's Print command). Choose “Save as PDF” in the print dialog. The print layout hides navigation and controls and includes the CV content. Disable the browser's extra headers and footers for a cleaner document. Review the preview before saving; pagination varies with browser, paper size, and scale.
 
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
+## Add or update a publication
 
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch.
+Copy a record in `_publications/` to a new `.md` file. The YAML block between the opening `---` lines is the record's metadata. Give the new record a unique, permanent `permalink`.
 
+```yaml
 ---
-<div align="center">
-    
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub contributors](https://img.shields.io/github/contributors/academicpages/academicpages.github.io.svg)](https://github.com/academicpages/academicpages.github.io/graphs/contributors)
-[![GitHub release](https://img.shields.io/github/v/release/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
+title: "Title of the paper"
+permalink: /publication/new-paper/
+layout: publication
+collection: publications
+lang: en
+description: "A short description of the paper."
+authors: "Author, A., and Haufs, E."
+year: "2026"
+sort_order: "2026-09"
+category: preprints
+status: submitted
+venue: "Journal name"
+featured: true
+arxiv_url: "https://arxiv.org/abs/REPLACE_WITH_ID"
+arxiv_id: "REPLACE_WITH_ID"
+pdf_url: "https://arxiv.org/pdf/REPLACE_WITH_ID"
+abstract: "The paper’s abstract."
+---
+```
 
-[![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
-[![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
-</div>
+Replace example values and remove links or fields that do not apply. The categories currently available are `articles`, `preprints`, `working`, and `theses`. Status values are `accepted`, `submitted`, `working`, and `thesis`. A submitted paper can use `category: preprints` and `status: submitted`; when accepted, update its category, status, venue, and year in this record.
+
+`sort_order` determines display order; use a quoted `YYYY-MM` or `YYYY-MM-DD` value. `featured: true` makes a paper eligible for the homepage's selected publications. Keep the selection small. The publication list and CV use the same record.
+
+Paper titles and abstracts stay in their original English across all three languages. Category headings, status labels, and controls are translated. The list offers expandable abstracts; each paper also has a detail page. Store an uploaded PDF in `files/` and use a link such as `/files/paper.pdf`.
+
+## Add talks and teaching
+
+Copy an existing record in the appropriate collection, assign a unique `permalink`, and update the title, year, venue, and description.
+
+For a talk, use `type_key: talk`, `contributed`, `invited`, `poster`, `workshop`, `visit`, or `contribution`. Set `date_precision: day` and `date: "YYYY-MM-DD"` when the day is known. If only a year is known, use `date_precision: year`, set `year`, and omit `date`. Keep `sort_order` consistent with the known date. Do not invent a precise date to make an entry sort correctly. Research titles can remain in English.
+
+Teaching records use `titles` and `descriptions` dictionaries with `en`, `de`, and `fr`, plus shared `period`, `sort_order`, venue, and location values. The translated teaching list and all CV versions reuse these records.
+
+### Update the optional talks map
+
+The talks list is the complete record. A talk appears on the map when it has a `map_city` that matches a location in `_data/talkmap_locations.yml`. Add a location there when needed, using a known latitude and longitude and following the existing entries.
+
+After changing talks or map locations, run:
+
+```bash
+ruby scripts/generate-talkmap.rb
+```
+
+Commit the resulting `talkmap/locations.json` together with its source edits. The generator uses local data; it does not need a geocoding service. CI checks that the generated file is up to date:
+
+```bash
+ruby scripts/generate-talkmap.rb --check
+```
+
+## How the languages and URLs work
+
+The default English pages live at `/`, `/cv/`, `/publications/`, and similar URLs. German and French pages use `/de/` and `/fr/` prefixes. Most `_pages/` files are short wrappers with a shared `layout`, a `lang`, a `translation_key`, and their own title, description, and permalink.
+
+Equivalent pages must have the same `translation_key` and one wrapper per language. The header uses that key to keep visitors on the equivalent page when they switch languages. The key also connects the pages' search-engine language links. Navigation entries refer to keys such as `about`, `publications`, `talks`, `teaching`, `cv`, and `contact`, rather than hand-built URLs.
+
+When adding a new translated section, create all three wrappers, add labels to the dictionaries, and add its key to `_data/navigation.yml` if it should appear in the header. Collection detail pages use their original content language; their translated indexes remain available through navigation. Keep existing permalinks stable. If a URL must change, use `redirect_from` to retain a route from its old address, provided that route does not belong to another page.
+
+## Preview locally
+
+Install Ruby with its development headers and Bundler first. The CI workflow uses Ruby 3.3 and Bundler 2.5.23; use those versions for a matching local environment. A compiler and `make` are needed for native gems. No npm build is needed. Then, from this repository:
+
+```bash
+bundle install
+bundle exec jekyll serve --livereload --host 127.0.0.1
+```
+
+Open <http://127.0.0.1:4000>. Jekyll rebuilds most content changes automatically. Restart the server after changing `_config.yml`. Stop it with `Ctrl+C`. Use `bundle exec` so commands use the versions selected by this project's Gemfile.
+
+If Bundler cannot write to the system gem directory, install gems inside the project instead:
+
+```bash
+bundle config set --local path vendor/bundle
+bundle install
+```
+
+The local Bundler configuration and generated gem files are ignored by Git. Do not delete a dependency lockfile as a routine troubleshooting step; it records dependency versions.
+
+## Check changes before publishing
+
+From the repository root, run:
+
+```bash
+ruby scripts/check-site.rb
+ruby scripts/generate-talkmap.rb --check
+bundle exec ruby tests/check_site_test.rb
+JEKYLL_ENV=production bundle exec jekyll build --trace
+bundle exec ruby scripts/check-site.rb --site _site
+```
+
+The first command needs only Ruby. It checks duplicate URLs, equivalent language pages, missing translations, navigation targets, record metadata, and accidentally enabled template examples. The final command checks generated internal links, fragments, assets, page languages, canonical URLs, and language equivalents. External websites are not fetched, so check new external links yourself.
+
+The GitHub Actions workflow in `.github/workflows/check-site.yml` runs these checks on pushes and pull requests. It validates the website; it does not deploy it. Publishing remains controlled by the repository's GitHub Pages settings. Preview both narrow and wide layouts and check the print preview when changing styles.
+
+Template blog posts, portfolio items, and demonstration pages are retained with `published: false`. Leave them disabled unless you deliberately replace them with real content and complete their routing and translation metadata.
+
+## Theme credits
+
+The site builds on [Academic Pages](https://github.com/academicpages/academicpages.github.io) and [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes). Their licenses and original attribution are retained in this repository.

@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{% assign detail_lang = page.lang | default: 'en' %}
+{% capture list_url %}{% include page-url.html key='publications' lang=detail_lang %}{% endcapture %}
+<main id="main" class="content-shell page-document">
+  <p><a class="text-link" href="{{ list_url | strip }}">← {{ site.data.research-ui[detail_lang].publication_back }}</a></p>
+  <header class="page-header"><h1 lang="en">{{ page.title | escape }}</h1></header>
+  {% include publication-entry.html item=page lang=detail_lang detail=true %}
+  {{ content }}
+</main>

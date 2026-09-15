@@ -1,44 +1,29 @@
-	
-    <!DOCTYPE html>
-    <html>
-    <head>
-    	<title>Leaflet debug page</title>
-
-    	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.0-beta.2/leaflet.css" />
-    	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.0-beta.2/leaflet.js"></script>
-    	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-    	<link rel="stylesheet" href="leaflet_dist/screen.css" />
-
-    	<link rel="stylesheet" href="leaflet_dist/MarkerCluster.css" />
-    	<link rel="stylesheet" href="leaflet_dist/MarkerCluster.Default.css" />
-    	<script src="leaflet_dist/leaflet.markercluster-src.js"></script>
-    	<script src="org-locations.js"></script>
-
-    </head>
-    <body>
-
-    	<div id="map"></div>
-    	<span>Mouse over a cluster to see the bounds of its children and click a cluster to zoom to those bounds</span>
-    	<script type="text/javascript">
-    		var tiles = L.tileLayer('http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-              maxZoom: 18,
-              attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012'
-                    }),
-    			latlng = L.latLng(30, 10);
-    		var map = L.map('map', {center: latlng, zoom: 0.7, layers: [tiles]});
-    		var markers = L.markerClusterGroup({
-    			showCoverageOnHover: false,
-    			maxClusterRadius: 80
-    			});
-    		for (var i = 0; i < addressPoints.length; i++) {
-    			var a = addressPoints[i];
-    			var title = a[0];
-    			var marker = L.marker(new L.LatLng(a[1], a[2]), { title: title });
-    			marker.bindPopup(title);
-    			markers.addLayer(marker);
-    		}
-    		map.addLayer(markers);
-    		map.zoomIn();
-    	</script>
-    </body>
-    </html>
+---
+layout: null
+sitemap: false
+permalink: /talkmap/map.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{ site.data.research-ui.en.map_title | escape }} — {{ site.title | escape }}</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="{{ '/talkmap/map.css' | relative_url }}">
+  <script id="map-config" type="application/json">{"baseurl": {{ site.baseurl | jsonify }}, "labels": {{ site.data.research-ui | jsonify | replace: '</', '<\/' }}}</script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+  <script src="{{ '/talkmap/map.js' | relative_url }}" defer></script>
+</head>
+<body>
+  <a class="skip-link" id="map-list-link" href="{{ '/talkmap.html' | relative_url }}#map-locations" target="_parent">{{ site.data.research-ui.en.map_locations }}</a>
+  <div class="map-toolbar" role="group" aria-label="{{ site.data.research-ui.en.map_regions }}">
+    <button type="button" data-region="all" disabled>{{ site.data.research-ui.en.map_all }}</button>
+    <button type="button" data-region="europe" disabled>{{ site.data.research-ui.en.map_europe }}</button>
+    <button type="button" data-region="america" disabled>{{ site.data.research-ui.en.map_america }}</button>
+  </div>
+  <main id="map" aria-label="{{ site.data.research-ui.en.map_title | escape }}"></main>
+  <p id="map-status" role="status">{{ site.data.research-ui.en.map_unavailable }}</p>
+</body>
+</html>

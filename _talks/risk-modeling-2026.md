@@ -1,0 +1,15 @@
+---
+title: "Multivariate Blockwise r-Largest Order Statistics"
+type_key: "poster"
+permalink: "/talks/risk-modeling-2026/"
+venue: "Advances in Risk Modeling"
+year: "2026"
+date_precision: "year"
+sort_order: "2026-00-02"
+location: "Zürich, Switzerland"
+map_city: "Zürich"
+layout: "talk"
+collection: "talks"
+lang: "en"
+description: "A contribution on joint work with Axel Bücher, Michaël Lalancette, and Stanislav Volgushev."
+---

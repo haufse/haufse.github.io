@@ -1,0 +1,37 @@
+name: Build and check website
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler: '2.5.23'
+          bundler-cache: true
+      - name: Check the link validator
+        run: bundle exec ruby tests/check_site_test.rb
+      - name: Check content and translations
+        run: ruby scripts/check-site.rb
+      - name: Check generated talk locations
+        run: ruby scripts/generate-talkmap.rb --check
+      - name: Build the website
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --trace
+      - name: Check generated links, assets, and languages
+        run: bundle exec ruby scripts/check-site.rb --site _site

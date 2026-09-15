@@ -1,0 +1,6 @@
+{% assign news_lang = page.lang | default: 'en' %}
+{% assign period_parts = include.item.period | split: '-' %}
+<li class="news-entry">
+  <time datetime="{{ include.item.period }}">{% if period_parts.size > 1 %}{% assign month_index = period_parts[1] | minus: 1 %}{{ site.data.i18n[news_lang].months[month_index] }} {% endif %}{{ period_parts[0] }}</time>
+  <div>{% if include.item.url %}<a href="{{ include.item.url }}">{{ include.item.text[news_lang] }}</a>{% else %}{{ include.item.text[news_lang] }}{% endif %}</div>
+</li>

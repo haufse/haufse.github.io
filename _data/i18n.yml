@@ -1,0 +1,148 @@
+---
+en:
+  nav:
+    about: About
+    publications: Publications
+    talks: Talks
+    teaching: Teaching
+    cv: CV
+    contact: Contact
+  menu: Menu
+  navigation: Main navigation
+  language: Language
+  skip: Skip to content
+  role: Doctoral researcher in mathematical statistics
+  location: Bochum, Germany
+  hero_lead: Mathematical statistics. Climate extremes. Rare events.
+  research: Research interests
+  selected_publications: Selected publications
+  all_publications: All publications
+  latest_news: Recent news
+  earlier_news: Earlier news
+  profile_links: Academic profiles
+  email: Email
+  phone: Telephone
+  address: Office address
+  office: Office
+  country: Germany
+  contact_intro: For questions about my research, teaching, or potential collaborations,
+    please get in touch by email.
+  back_home: Back to the homepage
+  not_found: Page not found
+  not_found_message: This page may have moved, or the address may be incorrect. Use
+    the navigation above or return to the homepage.
+  footer_note: Mathematical statistics at Ruhr University Bochum
+  built_with: Built with
+  view_cv: View CV
+  pronouns: he/him
+  months:
+  - January
+  - February
+  - March
+  - April
+  - May
+  - June
+  - July
+  - August
+  - September
+  - October
+  - November
+  - December
+de:
+  nav:
+    about: Über mich
+    publications: Publikationen
+    talks: Vorträge
+    teaching: Lehre
+    cv: Lebenslauf
+    contact: Kontakt
+  menu: Menü
+  navigation: Hauptnavigation
+  language: Sprache
+  skip: Zum Inhalt springen
+  role: Doktorand in Mathematischer Statistik
+  location: Bochum, Deutschland
+  hero_lead: Mathematische Statistik. Klimaextreme. Seltene Ereignisse.
+  research: Forschungsinteressen
+  selected_publications: Ausgewählte Publikationen
+  all_publications: Alle Publikationen
+  latest_news: Aktuelles
+  earlier_news: Frühere Meldungen
+  profile_links: Wissenschaftliche Profile
+  email: E-Mail
+  phone: Telefon
+  address: Büroanschrift
+  office: Büro
+  country: Deutschland
+  contact_intro: Bei Fragen zu meiner Forschung, zur Lehre oder zu einer möglichen
+    Zusammenarbeit freue ich mich über eine E-Mail.
+  back_home: Zur Startseite
+  not_found: Seite nicht gefunden
+  not_found_message: Diese Seite wurde möglicherweise verschoben oder die Adresse
+    ist nicht korrekt. Nutzen Sie die Navigation oder kehren Sie zur Startseite zurück.
+  footer_note: Mathematische Statistik an der Ruhr-Universität Bochum
+  built_with: Erstellt mit
+  view_cv: Zum Lebenslauf
+  pronouns: er/ihm
+  months:
+  - Januar
+  - Februar
+  - März
+  - April
+  - Mai
+  - Juni
+  - Juli
+  - August
+  - September
+  - Oktober
+  - November
+  - Dezember
+fr:
+  nav:
+    about: À propos
+    publications: Publications
+    talks: Présentations
+    teaching: Enseignement
+    cv: CV
+    contact: Contact
+  menu: Menu
+  navigation: Navigation principale
+  language: Langue
+  skip: Aller au contenu
+  role: Doctorant en statistique mathématique
+  location: Bochum, Allemagne
+  hero_lead: Statistique mathématique. Extrêmes climatiques. Événements rares.
+  research: Thèmes de recherche
+  selected_publications: Publications sélectionnées
+  all_publications: Toutes les publications
+  latest_news: Actualités
+  earlier_news: Actualités précédentes
+  profile_links: Profils scientifiques
+  email: E-mail
+  phone: Téléphone
+  address: Adresse professionnelle
+  office: Bureau
+  country: Allemagne
+  contact_intro: Pour toute question sur mes recherches, mon enseignement ou une éventuelle
+    collaboration, n’hésitez pas à me contacter par e-mail.
+  back_home: Retour à l’accueil
+  not_found: Page introuvable
+  not_found_message: Cette page a peut-être été déplacée ou son adresse est incorrecte.
+    Utilisez la navigation ou revenez à la page d’accueil.
+  footer_note: Statistique mathématique à l’Université de la Ruhr à Bochum
+  built_with: Réalisé avec
+  view_cv: Consulter le CV
+  pronouns: il/lui
+  months:
+  - janvier
+  - février
+  - mars
+  - avril
+  - mai
+  - juin
+  - juillet
+  - août
+  - septembre
+  - octobre
+  - novembre
+  - décembre

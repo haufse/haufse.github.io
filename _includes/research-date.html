@@ -1,0 +1,10 @@
+{%- assign date_item = include.item -%}
+{%- assign date_lang = include.lang | default: 'en' -%}
+{%- if date_item.period -%}
+  {{- date_item.period | escape -}}
+{%- elsif date_item.date_precision == 'day' -%}
+  {%- assign research_date_format = site.data.research-ui[date_lang].date_format -%}
+  <time datetime="{{ date_item.date | date: '%Y-%m-%d' }}">{{ date_item.date | date: research_date_format }}</time>
+{%- else -%}
+  {{- date_item.year | escape -}}
+{%- endif -%}

@@ -1,0 +1,35 @@
+{% assign talks_lang = include.lang | default: page.lang | default: 'en' %}
+{% assign talks_ui = site.data.research-ui[talks_lang] %}
+{% assign sorted_talks = site.talks | sort: 'sort_order' | reverse %}
+{% if include.compact %}{% assign talk_heading = 3 %}{% else %}{% assign talk_heading = 2 %}{% endif %}
+<div class="timeline">
+{% for talk_item in sorted_talks %}
+  {% if talk_item.type_key == 'visit' %}{% continue %}{% endif %}
+  {% if include.compact and talk_item.cv == false %}{% continue %}{% endif %}
+  <article class="timeline-entry">
+    <div class="timeline-date">{% include research-date.html item=talk_item lang=talks_lang %}</div>
+    <div class="timeline-content">
+      <p class="publication-meta">{{ talks_ui.types[talk_item.type_key] }}</p>
+      <h{{ talk_heading }}><a href="{{ talk_item.url | relative_url }}" lang="en">{{ talk_item.title | escape }}</a></h{{ talk_heading }}>
+      <p>{{ talk_item.venue | escape }}{% if talk_item.location %}<br>{{ talk_item.location | escape }}{% endif %}</p>
+    </div>
+  </article>
+{% endfor %}
+</div>
+<p>{{ talks_ui.additional_talks }}</p>
+{% unless include.compact %}
+{% assign research_visits = sorted_talks | where: 'type_key', 'visit' %}
+{% if research_visits.size > 0 %}
+<section class="research-visits">
+  <h2 class="section-heading">{{ talks_ui.research_visits }}</h2>
+  <div class="timeline">
+  {% for visit in research_visits %}
+    <article class="timeline-entry">
+      <div class="timeline-date">{% include research-date.html item=visit lang=talks_lang %}</div>
+      <div class="timeline-content"><h3><a href="{{ visit.url | relative_url }}" lang="en">{{ visit.title | escape }}</a></h3><p>{{ visit.location | escape }}</p></div>
+    </article>
+  {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endunless %}

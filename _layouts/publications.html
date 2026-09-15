@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<main id="main" class="content-shell page-document">
+  <header class="page-header"><h1>{{ page.title }}</h1><p class="page-intro">{{ page.description }}</p></header>
+  {% if site.author.googlescholar %}<p><a class="text-link" href="{{ site.author.googlescholar | escape }}">Google Scholar</a></p>{% endif %}
+  {% include publication-list.html lang=page.lang %}
+  {{ content }}
+</main>

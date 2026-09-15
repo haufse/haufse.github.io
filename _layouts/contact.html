@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{% assign contact_lang = page.lang | default: 'en' %}
+{% assign contact_ui = site.data.i18n[contact_lang] %}
+{% assign contact = site.data.contact %}
+<main id="main" class="content-shell page-document">
+  <header class="page-header"><p class="eyebrow">{{ site.name }}</p><h1>{{ page.title }}</h1><p class="page-intro">{{ contact_ui.contact_intro }}</p></header>
+  <div class="contact-grid">
+    <section class="contact-card"><h2>{{ contact_ui.email }}</h2><a class="contact-email" href="mailto:{{ contact.email }}">{{ contact.email }}</a><h2>{{ contact_ui.phone }}</h2><a href="tel:{{ contact.phone_uri }}">{{ contact.phone }}</a></section>
+    <section class="contact-card"><h2>{{ contact_ui.address }}</h2><address><strong>{{ site.name }}</strong><br>{{ contact.institution[contact_lang] }}<br>{{ contact.faculty[contact_lang] }}<br><a href="{{ contact.chair_url }}">{{ contact.chair[contact_lang] }}</a><br>{{ contact_ui.office }} {{ contact.office }}<br>{{ contact.street }}<br>{{ contact.postal_code }} {{ contact.city }}<br>{{ contact_ui.country }}</address></section>
+  </div>
+  <section class="contact-profiles"><h2>{{ contact_ui.profile_links }}</h2><div class="profile-links"><a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a><a href="{{ site.author.arxiv | escape }}">arXiv ↗</a><a href="{{ site.author.orcid }}">ORCID ↗</a><a href="https://github.com/{{ site.author.github }}">GitHub ↗</a><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn ↗</a></div></section>
+</main>

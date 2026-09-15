@@ -1,0 +1,83 @@
+---
+layout: default
+---
+{% assign lang = page.lang | default: 'en' %}
+{% assign cv = site.data.cv %}
+<main id="main" class="content-shell">
+  <article class="page-document cv-document">
+    <header class="page-header">
+      <p class="eyebrow">{{ site.author.name | default: site.name | escape }}</p>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="page-intro">{{ page.description | escape }}</p>
+      <div class="cv-print-control">
+        <button type="button" class="button button-secondary print-button" data-print aria-describedby="cv-print-hint">{{ cv.ui.print[lang] | default: cv.ui.print.en }}</button>
+        <p id="cv-print-hint" class="print-hint">{{ cv.ui.print_hint[lang] | default: cv.ui.print_hint.en }}</p>
+      </div>
+    </header>
+
+    <nav class="cv-nav" aria-label="{{ cv.ui.navigation[lang] | default: cv.ui.navigation.en | escape }}">
+      <ul>
+        {% for section in cv.sections %}
+          <li><a href="#cv-{{ section.id }}">{{ section.title[lang] | default: section.title.en | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+
+    {% for section in cv.sections %}
+      <section class="cv-section" id="cv-{{ section.id }}" aria-labelledby="cv-{{ section.id }}-title">
+        <h2 id="cv-{{ section.id }}-title">{{ section.title[lang] | default: section.title.en | escape }}</h2>
+        {% case section.collection %}
+          {% when 'publications' %}
+            {% include publication-list.html lang=lang compact=true %}
+          {% when 'talks' %}
+            {% include talk-list.html lang=lang compact=true %}
+          {% when 'teaching' %}
+            {% include teaching-list.html lang=lang compact=true %}
+          {% else %}
+            <div class="timeline">
+              {% for entry in section.entries %}
+                {% if entry.visit %}
+                  {% assign visit = site.talks | where: "record_id", entry.visit | first %}
+                  {% include cv-visit.html visit=visit lang=lang %}
+                {% else %}
+                <div class="timeline-entry{% unless entry.period %} timeline-entry--undated{% endunless %}">
+                  {% if entry.period %}
+                    <div class="timeline-date">
+                      {{ entry.period | escape }}
+                      {% if entry.expected %}<small>({{ cv.ui.expected[lang] | default: cv.ui.expected.en }})</small>{% endif %}
+                    </div>
+                  {% endif %}
+                  <div class="timeline-content">
+                    <h3>{{ entry.title[lang] | default: entry.title.en | escape }}</h3>
+                    {% if entry.institution %}
+                      {% assign institution = cv.institutions[entry.institution] %}
+                      <p class="timeline-institution">{{ institution.name | escape }}{% if institution.country %}, {{ cv.countries[institution.country][lang] | default: cv.countries[institution.country].en | escape }}{% endif %}</p>
+                    {% endif %}
+                    {% if entry.details %}
+                      <ul>
+                        {% for detail in entry.details %}
+                          {% assign detail_text = detail[lang] | default: detail.en %}
+                          {% for fact in entry.facts %}
+                            {% assign placeholder = fact[0] | prepend: '%' | append: '%' %}
+                            {% assign fact_value = fact[1] | append: '' %}
+                            {% if lang != 'en' %}
+                              {% if fact[0] == 'grade' or fact[0] == 'best_grade' %}
+                                {% assign fact_value = fact_value | replace: '.', ',' %}
+                              {% endif %}
+                            {% endif %}
+                            {% assign detail_text = detail_text | replace: placeholder, fact_value %}
+                          {% endfor %}
+                          <li>{{ detail_text | markdownify }}</li>
+                        {% endfor %}
+                      </ul>
+                    {% endif %}
+                  </div>
+                </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+        {% endcase %}
+      </section>
+    {% endfor %}
+  </article>
+</main>

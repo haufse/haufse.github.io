@@ -1,0 +1,191 @@
+{
+  "locations": [
+    {
+      "city": "Bielefeld",
+      "latitude": 52.03392,
+      "longitude": 8.52578,
+      "events": [
+        {
+          "venue": "Studienstiftung",
+          "type": "talk"
+        }
+      ]
+    },
+    {
+      "city": "Bochum",
+      "latitude": 51.4441576,
+      "longitude": 7.2609654,
+      "events": [
+        {
+          "title": "Top Two MLE Using Disjoint & Sliding Block Maxima",
+          "venue": "Bernoulli-IMS World Congress in Probability & Statistics",
+          "year": "2024",
+          "type": "poster",
+          "url": "/talks/2024-08-15-poster"
+        }
+      ]
+    },
+    {
+      "city": "Bonn",
+      "latitude": 50.7311926,
+      "longitude": 7.0707041,
+      "events": [
+        {
+          "title": "Top-Two & Synthesis",
+          "venue": "ClimXtreme midterm meeting",
+          "year": "2025",
+          "type": "poster",
+          "url": "/talks/2025-02-11-poster"
+        }
+      ]
+    },
+    {
+      "city": "Bremen",
+      "latitude": 53.106979,
+      "longitude": 8.85203,
+      "events": [
+        {
+          "venue": "ZeSOB Seminar",
+          "type": "talk"
+        }
+      ]
+    },
+    {
+      "city": "Chapel Hill",
+      "latitude": 35.9050353,
+      "longitude": -79.0477533,
+      "events": [
+        {
+          "title": "Extreme Value Analysis based on Blockwise Top-Two Order Statistics",
+          "venue": "Extreme Value Analysis Conference 2025",
+          "year": "2025",
+          "type": "contributed",
+          "url": "/talks/2025-06-25-talk"
+        }
+      ]
+    },
+    {
+      "city": "Delft",
+      "latitude": 51.996389,
+      "longitude": 4.378528,
+      "events": [
+        {
+          "title": "Evidence Synthesis in Probabilistic Extreme Event Attribution: From Attribution Measures to Model Parameters",
+          "venue": "International Conference on Advances in Extreme Value Analysis and Application to Natural Hazards (EVAN)",
+          "year": "2026",
+          "type": "contributed",
+          "url": "/talks/evan-2026/"
+        }
+      ]
+    },
+    {
+      "city": "Dortmund",
+      "latitude": 51.4920599,
+      "longitude": 7.4153013,
+      "events": [
+        {
+          "title": "Extreme Value Analysis based on Blockwise Top-Two Order Statistics",
+          "venue": "ClimXtreme Module B Meeting",
+          "year": "2024",
+          "type": "talk",
+          "url": "/talks/2024-09-30-talk"
+        }
+      ]
+    },
+    {
+      "city": "Düsseldorf",
+      "latitude": 51.1907732,
+      "longitude": 6.7935167,
+      "events": [
+        {
+          "title": "Extreme Value Analysis based on Blockwise Top-Two Order Statistics",
+          "venue": "Oberseminar “Spezielle Stochastische Probleme”",
+          "year": "2025",
+          "type": "talk",
+          "url": "/talks/2025-05-12-talk"
+        }
+      ]
+    },
+    {
+      "city": "Gießen",
+      "latitude": 50.5804148,
+      "longitude": 8.6771688,
+      "events": [
+        {
+          "title": "Workshop: Statistics of Extremes",
+          "venue": "ClimXtreme Module C Meeting",
+          "year": "2024",
+          "type": "workshop",
+          "url": "/talks/2024-11-13-workshop"
+        }
+      ]
+    },
+    {
+      "city": "Leuven",
+      "latitude": 50.863694,
+      "longitude": 4.678083,
+      "events": [
+        {
+          "title": "Research visit at KU Leuven",
+          "venue": "KU Leuven",
+          "year": "2026",
+          "type": "visit",
+          "url": "/talks/leuven-2026/"
+        }
+      ]
+    },
+    {
+      "city": "Montréal",
+      "latitude": 45.513713,
+      "longitude": -73.5617177,
+      "events": [
+        {
+          "title": "Research visit at Université du Québec à Montréal",
+          "venue": "Université du Québec à Montréal",
+          "year": "2025",
+          "type": "visit",
+          "url": "/talks/2025-08-01-visit"
+        }
+      ]
+    },
+    {
+      "city": "Stuttgart",
+      "latitude": 48.747356,
+      "longitude": 9.104614,
+      "events": [
+        {
+          "venue": "ClimXtreme",
+          "type": "talk"
+        }
+      ]
+    },
+    {
+      "city": "Toronto",
+      "latitude": 43.6591104,
+      "longitude": -79.3912066,
+      "events": [
+        {
+          "title": "Research visit at the University of Toronto",
+          "venue": "Department of Statistics, University of Toronto",
+          "year": "2025",
+          "type": "visit",
+          "url": "/talks/2025-07-01-visit"
+        }
+      ]
+    },
+    {
+      "city": "Zürich",
+      "latitude": 47.375861,
+      "longitude": 8.54775,
+      "events": [
+        {
+          "title": "Multivariate Blockwise r-Largest Order Statistics",
+          "venue": "Advances in Risk Modeling",
+          "year": "2026",
+          "type": "poster",
+          "url": "/talks/risk-modeling-2026/"
+        }
+      ]
+    }
+  ]
+}
