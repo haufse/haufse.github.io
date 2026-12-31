@@ -1,11 +1,11 @@
 ---
 title: "Evidence Synthesis in Probabilistic Extreme Event Attribution: From Attribution Measures to Model Parameters"
-category: "preprints"
+category: "articles"
 permalink: "/publication/evidence-synthesis/"
 authors: "Haufs, E., Bücher, A., and Schröter, J."
-year: "2026+"
-sort_order: "2026-02"
-status: "submitted"
+year: "2027"
+sort_order: "2026-03"
+status: "accepted"
 venue: "Environmetrics"
 featured: true
 arxiv_url: "https://arxiv.org/abs/2607.19516"

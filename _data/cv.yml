@@ -42,7 +42,7 @@ institutions:
   rub_research_school:
     name: RUB Research School
   reviewed_journals:
-    name: Extremes; Journal of Multivariate Analysis; Statistics and Computing
+    name: Extremes; Journal of Multivariate Analysis; Statistics; Statistics and Computing
   novesia:
     name: DJK Novesia Neuss
 countries:
@@ -250,7 +250,7 @@ sections:
       mathematics_society: Deutsche Mathematiker-Vereinigung (DMV)
       chemistry_society: Gesellschaft Deutscher Chemiker (GDCh)
       medal: Theodor-Schwann
-      city: Neuss
+      association: Heimatfreunde Neuss
     details:
     - en: "%mathematics_society%."
       de: "%mathematics_society%."
@@ -258,9 +258,9 @@ sections:
     - en: "%chemistry_society%."
       de: "%chemistry_society%."
       fr: "%chemistry_society%."
-    - en: "%medal% Medal of the City of %city% for the best STEM performance."
-      de: "%medal%-Medaille der Stadt %city% für die beste MINT-Leistung."
-      fr: Médaille %medal% de la ville de %city% pour les meilleurs résultats en sciences,
+    - en: "%medal% Medal of the %association% for the best STEM performance."
+      de: "%medal%-Medaille der %association% für die beste MINT-Leistung."
+      fr: Médaille %medal% des %association% pour les meilleurs résultats en sciences,
         technologie, ingénierie et mathématiques.
     - en: Numerous successful participations in student competitions, particularly
         Mathematical Olympiads.
@@ -323,7 +323,7 @@ sections:
     de: Ehrenamtliche Tätigkeiten
     fr: Engagement bénévole
   entries:
-  - period: 2016–2025
+  - period: 2016–
     title:
       en: Mathematical academies
       de: Mathematische Akademien

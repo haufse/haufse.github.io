@@ -6,7 +6,7 @@ titles:
   fr: "Académies de mathématiques"
 permalink: "/teaching/mathematical-academies/"
 year: "2026"
-period: "2021–2026"
+period: "2021–"
 date_precision: "period"
 sort_order: "2026-01"
 descriptions:
