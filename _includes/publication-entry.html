@@ -9,6 +9,7 @@
   <p class="publication-meta">{{ publication.authors | escape }} ({{ publication.year | escape }}).</p>
   <p class="publication-meta"><span class="status-label">{{ publication_ui[publication.status] | escape }}</span>{% if publication.venue %} <span>{{ publication.venue | escape }}</span>{% endif %}</p>
   <div class="publication-actions">
+    {% if publication.doi %}<a class="text-link" href="https://doi.org/{{ publication.doi | escape }}">{{ publication_ui.doi }}:{{ publication.doi | escape }}</a>{% endif %}
     {% if publication.arxiv_url %}<a class="text-link" href="{{ publication.arxiv_url | escape }}">{{ publication_ui.arxiv }}:{{ publication.arxiv_id | escape }}</a>{% endif %}
     {% if publication.pdf_url %}<a class="text-link" href="{{ publication.pdf_url | escape }}" aria-label="{{ publication_ui.pdf | escape }} — {{ publication.title | escape }}">{{ publication_ui.pdf }}</a>{% endif %}
     {% unless include.detail %}<a class="text-link" href="{{ publication.url | relative_url }}" aria-label="{{ publication_ui.details | escape }} — {{ publication.title | escape }}">{{ publication_ui.details }}</a>{% endunless %}

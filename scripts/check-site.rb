@@ -271,7 +271,7 @@ class SiteChecks
       %w[authors year status].each do |key|
         error("#{record[:source]}: #{key} is required") if blank?(record[:data][key])
       end
-      statuses = %w[accepted submitted working thesis]
+      statuses = %w[published_online accepted submitted working thesis]
       error("#{record[:source]}: unknown publication status") unless statuses.include?(record[:data]['status'])
     end
   end

@@ -99,7 +99,7 @@ abstract: "The paper’s abstract."
 ---
 ```
 
-Replace example values and remove links or fields that do not apply. The categories currently available are `articles`, `preprints`, `working`, and `theses`. Status values are `accepted`, `submitted`, `working`, and `thesis`. A submitted paper can use `category: preprints` and `status: submitted`; when accepted, update its category, status, venue, and year in this record.
+Replace example values and remove links or fields that do not apply. The categories currently available are `articles`, `preprints`, `working`, and `theses`. Status values are `published_online`, `accepted`, `submitted`, `working`, and `thesis`; an optional `doi` (without `https://doi.org/`) adds a DOI link. A submitted paper can use `category: preprints` and `status: submitted`; when accepted, update its category, status, venue, and year in this record.
 
 `sort_order` determines display order; use a quoted `YYYY-MM` or `YYYY-MM-DD` value. `featured: true` makes a paper eligible for the homepage's selected publications. Keep the selection small. The publication list and CV use the same record.
 

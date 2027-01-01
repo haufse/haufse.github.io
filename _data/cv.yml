@@ -145,30 +145,32 @@ sections:
     facts:
       project: ClimXtreme
       funder: BMFTR
+      project_end: '03.2027'
     details:
-    - en: "%project% project, funded by the %funder%."
-      de: "%project%-Projekt, gefördert durch das %funder%."
-      fr: Projet %project%, financé par le %funder%.
+    - en: "%project% project, funded by the %funder%, until %project_end%; university-funded position thereafter."
+      de: "%project%-Projekt, gefördert durch das %funder%, bis %project_end%; danach Haushaltsstelle."
+      fr: Projet %project%, financé par le %funder%, jusqu’en %project_end% ; ensuite, poste financé
+        par l’université.
   - visit: leuven-2026
   - visit: 2025-08-01-visit
   - visit: 2025-07-01-visit
   - period: 2022–2023
     title:
       en: Teaching assistant
-      de: Lehrassistenz
+      de: Lehrassistent
       fr: Assistant d’enseignement
     institution: hhu
   - period: 2021–2023
     title:
-      en: Working student & bachelor’s thesis
-      de: Werkstudent & Bachelorarbeit
+      en: Student assistant & bachelor’s thesis
+      de: Studentische Hilfskraft & Bachelorarbeit
       fr: Assistant étudiant et mémoire de licence
     institution: juelich
     facts:
       assistant_period: 2021–2022
       assistant_institutes: Institute of Computational and Systems Neuroscience (INM-6)
         & Theoretical Neuroscience (IAS-6)
-      thesis_institute: Institute for Structural and Functional Organisation of the
+      thesis_institute: Institute of Structural and Functional Organisation of the
         Brain (INM-1)
     details:
     - en: "%assistant_period%: student assistant at the %assistant_institutes%."
@@ -323,42 +325,38 @@ sections:
     de: Ehrenamtliche Tätigkeiten
     fr: Engagement bénévole
   entries:
-  - period: 2016–
+  - period: 2021–
     title:
       en: Mathematical academies
       de: Mathematische Akademien
       fr: Académies de mathématiques
     details:
-    - en: Associated with the Mathematical Olympiads; attendance during school.
-      de: Im Umfeld der Mathematik-Olympiaden; Teilnahme während der Schulzeit.
-      fr: En lien avec les Olympiades de mathématiques ; participation pendant la
-        scolarité.
+    - en: Associated with the Mathematical Olympiads.
+      de: Im Umfeld der Mathematik-Olympiaden.
+      fr: En lien avec les Olympiades de mathématiques.
     - en: Lecturer at regional mathematical weekends since completing the Abitur.
       de: Seit dem Abitur Dozent bei regionalen mathematischen Wochenenden.
       fr: Intervenant lors de week-ends régionaux de mathématiques depuis l’Abitur.
-  - period: 2016–2025
+  - period: 2023–
     title:
       en: Mathematical Olympiads
       de: Mathematik-Olympiaden
       fr: Olympiades de mathématiques
     facts:
-      coordination_year: '2025'
+      coordinator_since: '2025'
       city: Bochum
       coordination_round: 2
       rounds: 3
       grader_since: '2023'
     details:
-    - en: Coordinator of grading for round %coordination_round% in %city% in %coordination_year%.
-      de: Koordination der Korrektur der %coordination_round%. Runde %coordination_year%
+    - en: Coordinator of grading for round %coordination_round% in %city% since %coordinator_since%.
+      de: Seit %coordinator_since% Koordination der Korrektur der %coordination_round%. Runde
         in %city%.
-      fr: Coordination de la correction du tour %coordination_round% à %city% en %coordination_year%.
-    - en: Several successful participations in the first %rounds% rounds.
-      de: Mehrfache erfolgreiche Teilnahme an den ersten %rounds% Runden.
-      fr: Plusieurs participations réussies aux %rounds% premiers tours.
+      fr: Coordination de la correction du tour %coordination_round% à %city% depuis %coordinator_since%.
     - en: Proofreader and grader in the first %rounds% rounds since %grader_since%.
       de: Seit %grader_since% Korrektor und Gutachter in den ersten %rounds% Runden.
       fr: Correcteur et évaluateur des %rounds% premiers tours depuis %grader_since%.
-  - period: 2025–2026
+  - period: 2025–
     title:
       en: Youth table tennis coach & youth department chair
       de: Jugendtrainer & Jugendleiter Tischtennis
@@ -414,9 +412,9 @@ sections:
       de: Sport
       fr: Sport
     details:
-    - en: 'Table tennis: active player and voluntary assistant youth coach.'
-      de: 'Tischtennis: aktiver Spieler und ehrenamtlicher Co-Trainer im Jugendbereich.'
-      fr: 'Tennis de table : joueur actif et entraîneur adjoint bénévole de jeunes.'
+    - en: 'Table tennis: active player and voluntary youth coach.'
+      de: 'Tischtennis: aktiver Spieler und ehrenamtlicher Jugendtrainer.'
+      fr: 'Tennis de table : joueur actif et entraîneur bénévole de jeunes.'
     - en: Road cycling and mountain biking.
       de: Rennrad und Mountainbike.
       fr: Cyclisme sur route et VTT.
