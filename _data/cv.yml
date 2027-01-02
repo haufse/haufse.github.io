@@ -175,7 +175,7 @@ sections:
     details:
     - en: "%assistant_period%: student assistant at the %assistant_institutes%."
       de: "%assistant_period%: studentische Hilfskraft am %assistant_institutes%."
-      fr: "%assistant_period% : assistant étudiant au %assistant_institutes%."
+      fr: "%assistant_period% : assistant étudiant à l’%assistant_institutes%."
     - en: Machine learning, including hidden Markov models, applied to in vivo macaque
         spike data.
       de: Maschinelles Lernen, einschließlich Hidden-Markov-Modellen, angewandt auf
@@ -184,7 +184,7 @@ sections:
         à des données d’activité neuronale enregistrées in vivo chez le macaque.
     - en: Bachelor’s thesis at the %thesis_institute%.
       de: Bachelorarbeit am %thesis_institute%.
-      fr: Mémoire de licence au %thesis_institute%.
+      fr: Mémoire de licence à l’%thesis_institute%.
 - id: honors
   title:
     en: Honors & grants
